@@ -1,0 +1,10 @@
+n,m,a,b=map(int,input().split())
+if(a<(b/m)):
+    print(n*a)
+else:
+    t=n//m
+    r=n%m
+    if(r*a<b):
+        print(t*b+r*a)
+    else:
+        print(t*b+b)
